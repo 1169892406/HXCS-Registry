@@ -1,6 +1,6 @@
 {
   "registry_version": "1",
-  "updated_at": "2026-11-30T15:31:44Z",
+  "updated_at": "2026-11-30T16:18:04Z",
   "trust_root": {
     "key_id": "hxcs-community",
     "public_key_b64": "sIj14U1dua4pFbC9/PZN7ehtmI/ICHlO6CS1SMkMXbI=",
@@ -83,10 +83,10 @@
     {
       "plugin_id": "homex.hxcs",
       "name": "HXCS 社区商店",
-      "version": "1.2.7",
+      "version": "1.4.1",
       "type": "prebuilt",
       "description": "社区插件商店 + HA 兼容运行时。新增：内置 HACS 官方商店目录（6113 个 HA 集成 + 1365 个前端卡片），支持搜索/分页/一键安装；安装时按仓库自动解析最新 release 的 <domain>.zip 并加载。",
-      "package_url": "plugins/hxcs/releases/homex.hxcs-1.2.7.hpkg",
+      "package_url": "plugins/hxcs/releases/homex.hxcs-1.4.1.hpkg",
       "source_repo": "https://github.com/1169892406/HXCS",
       "license": "MIT",
       "github_stars": 1,
@@ -98,7 +98,7 @@
         "network.outbound",
         "config.read"
       ],
-      "package_sha256": "d9105edb12d2fda96ca910e6e6665eb308ee7acb81df243fc1d4de2a52048f2c"
+      "package_sha256": "ff78952b4b59335142436eb55fc2cbb5658fd956f0ecb01ccdea690a6612fd05"
     },
     {
       "plugin_id": "hx.mqtt_broker",
